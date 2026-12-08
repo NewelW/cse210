@@ -1,9 +1,9 @@
 public class Address(string street, string city, string state, string country)
 {
-    public string _street = street; 
-    public string _city = city; 
-    public string _state = state; 
-    public string _country = country; 
+    private string _street = street; 
+    private string _city = city; 
+    private string _state = state; 
+    private string _country = country; 
 
     public bool InUSA()
     {
